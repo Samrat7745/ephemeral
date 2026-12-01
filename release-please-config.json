@@ -12,10 +12,6 @@
     "charts/ephemeral": {
       "package-name": "chart",
       "release-type": "helm"
-    },
-    "ephemeral-java-client": {
-      "package-name": "java-client",
-      "release-type": "maven"
     }
   }
 }

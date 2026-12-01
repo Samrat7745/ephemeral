@@ -11,7 +11,7 @@ module.exports = {
         "scope-enum": [
             2,
             "always",
-            ["service", "chart", "java-client"],
+            ["service", "chart", "client"],
         ],
     },
 };

@@ -31,8 +31,8 @@ Ephemeral is composed of these components:
   between MPC engines by configuring Istio to route incoming traffic from remote
   MPC engines to the Ephemeral Knative pods.
 
-- **[Client](ephemeral-java-client)** - A Java client that can be used to invoke
-  Ephemeral functions.
+- **[Client](pkg/client)** - A Go client that can be used to invoke Ephemeral
+  functions.
 
 - **[Helm Chart](charts/ephemeral)** - A Helm chart to deploy Ephemeral on a
   Kubernetes cluster.
